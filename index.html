@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO & Marketing Content for "GPT-5.1 API" Scenario -->
+    <title>首发体验 GPT-5.1 API 接口 | 简易API - 国内高速直连，稳定访问</title>
+    <meta name="description" content="抢先体验 GPT-5.1 API！简易API提供国内高速、稳定的API中转服务，解决网络限制和高延迟问题。注册即送免费额度，让您的应用率先集成未来AI技术。">
+    <meta name="keywords" content="GPT-5.1 API, GPT-5.1 API 接口, GPT-5.1 API Key, 体验 GPT-5.1, GPT-5.1 国内, AI API 中转, 大模型 API, Claude API, OpenAI API">
+
+    <!-- Open Graph / Social Media Meta Tags -->
+    <meta property="og:title" content="首发体验 GPT-5.1 API 接口 | 简易API">
+    <meta property="og:description" content="国内高速直连，稳定访问GPT-5.1、Claude、GPT-4o等前沿大模型。注册即送免费额度，助您抢占AI技术先机。">
+    <meta property="og:url" content="https://jeniya.cn/">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <!-- Technical Meta Tags -->
+    <meta http-equiv='content-language' content='zh-CN'>
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+    <meta http-equiv="Pragma" content="no-cache">
+    <meta http-equiv="Expires" content="0">
+    <meta name="msvalidate.01" content="36CC1147BAC558447DA0D92095C7B6FA" />
+
+    <link rel="icon" href="/openai.png" type="image/x-icon">
+
+    <style>
+        /* CSS Reset & Basic Setup */
+        :root {
+            --primary-color-start: #4f46e5;
+            --primary-color-end: #8b5cf6;
+            --text-color-dark: #1f2937;
+            --text-color-light: #4b5563;
+            --bg-color-light: #f9fafb;
+            --bg-color-white: #ffffff;
+            --border-color: #e5e7eb;
+        }
+        
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            margin: 0;
+            background-color: var(--bg-color-light);
+            color: var(--text-color-dark);
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        /* Layout */
+        .container {
+            max-width: 960px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header / Hero Section */
+        .hero {
+            text-align: center;
+            padding: 100px 20px 80px 20px;
+            background-color: var(--bg-color-white);
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            font-weight: 800;
+            margin-bottom: 20px;
+            background: linear-gradient(90deg, var(--primary-color-start), var(--primary-color-end));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            letter-spacing: -1px;
+        }
+
+        .hero .subtitle {
+            font-size: 20px;
+            color: var(--text-color-light);
+            max-width: 700px;
+            margin: 0 auto 40px auto;
+        }
+
+        /* Call to Action Button */
+        .cta-button {
+            display: inline-block;
+            padding: 16px 36px;
+            background: linear-gradient(90deg, var(--primary-color-start), var(--primary-color-end));
+            color: white;
+            text-decoration: none;
+            border-radius: 50px;
+            font-size: 18px;
+            font-weight: bold;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 7px 20px rgba(79, 70, 229, 0.3);
+        }
+        
+        .update-time {
+            margin-top: 20px;
+            font-size: 14px;
+            color: #9ca3af;
+        }
+
+        /* Content Sections */
+        .content-section {
+            padding: 80px 0;
+        }
+        
+        .card {
+            background-color: var(--bg-color-white);
+            border-radius: 12px;
+            padding: 30px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+            margin-bottom: 30px;
+            border: 1px solid var(--border-color);
+        }
+
+        .card h2 {
+            font-size: 32px;
+            margin-top: 0;
+            border-left: 4px solid var(--primary-color-start);
+            padding-left: 15px;
+        }
+
+        .card p, .card li {
+            font-size: 16px;
+            color: var(--text-color-light);
+        }
+        
+        .card ul, .card ol {
+            padding-left: 20px;
+        }
+        
+        .highlight {
+            font-weight: bold;
+            color: var(--primary-color-start);
+        }
+
+        a.highlight-link {
+            font-weight: bold;
+            color: var(--primary-color-start);
+            text-decoration: none;
+            border-bottom: 2px solid transparent;
+            transition: border-bottom 0.2s;
+        }
+        a.highlight-link:hover {
+            border-bottom: 2px solid var(--primary-color-end);
+        }
+
+        /* Comparison Table */
+        .comparison-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+            font-size: 15px;
+        }
+        .comparison-table th, .comparison-table td {
+            border: 1px solid var(--border-color);
+            padding: 12px 15px;
+            text-align: left;
+        }
+        .comparison-table th {
+            background-color: var(--bg-color-light);
+            font-weight: 600;
+        }
+        .comparison-table td:nth-child(3) {
+            font-weight: bold;
+            color: var(--primary-color-start);
+        }
+        .comparison-table .check-mark {
+            color: #10b981;
+            font-weight: bold;
+        }
+
+        /* Code Block */
+        pre {
+            background-color: #f3f4f6;
+            padding: 20px;
+            border-radius: 8px;
+            overflow-x: auto;
+            font-size: 14px;
+            line-height: 1.5;
+        }
+        code {
+            font-family: "SF Mono", "Fira Code", "Source Code Pro", Menlo, Consolas, Monaco, monospace;
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .hero {
+                padding: 60px 20px;
+            }
+            .hero h1 {
+                font-size: 36px;
+            }
+            .hero .subtitle {
+                font-size: 18px;
+            }
+            .card h2 {
+                font-size: 28px;
+            }
+            .comparison-table {
+                display: block;
+                overflow-x: auto;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="hero">
+        <div class="container">
+            <h1>还在等待？抢先体验 GPT-5.1 API，释放未来 AI 的力量</h1>
+            <p class="subtitle">想第一时间将革命性的 GPT-5.1 集成到您的应用中，却苦于官方渠道的延迟发布、网络限制和复杂申请流程？<br>我们为您提供一站式解决方案。</p>
+            <a href="https://jeniya.cn/" target="_self" class="cta-button">立即注册，获取免费额度</a>
+            <p class="update-time">服务状态更新于: <strong id="curdate"></strong></p>
+        </div>
+    </header>
+
+    <main class="content-section">
+        <div class="container">
+
+            <div class="card">
+                <h2>您的 <span class="highlight">GPT-5.1</span> 专属接入方案</h2>
+                <p>我们的API中转服务为您扫清所有障碍。通过我们优化过的国内节点，您无需等待，即可获得<span class="highlight">稳定、高速、低成本</span>的 GPT-5.1 API 访问权限。一个统一的 API Key，兼容现有代码，让您专注于创新，而非繁琐的接入问题。</p>
+                <ul>
+                    <li>✅ <strong class="highlight">抢先体验</strong>: 无需等待官方名单，第一时间接入 GPT-5.1。</li>
+                    <li>✅ <strong class="highlight">国内直连</strong>: 毫秒级响应，告别网络延迟与连接失败。</li>
+                    <li>✅ <strong class="highlight">模型丰富</strong>: 统一访问 GPT-5.1、GPT-4o、Claude 3.5 Sonnet 等所有前沿模型。</li>
+                    <li>✅ <strong class="highlight">成本优化</strong>: 价格比官方更具优势，按需付费，无隐形成本。</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h2>官方渠道 vs 简易API 中转服务</h2>
+                <table class="comparison-table">
+                    <thead>
+                        <tr>
+                            <th>对比项</th>
+                            <th>官方API服务</th>
+                            <th><a href="https://jeniya.cn/" target="_blank" class="highlight-link">简易API</a> 中转站</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>GPT-5.1 访问</strong></td>
+                            <td>需申请，等待漫长</td>
+                            <td class="check-mark">✅ 注册即享，抢先体验</td>
+                        </tr>
+                        <tr>
+                            <td><strong>访问方式</strong></td>
+                            <td>需要海外网络环境</td>
+                            <td class="check-mark">✅ 国内稳定直连</td>
+                        </tr>
+                        <tr>
+                            <td><strong>接口延迟</strong></td>
+                            <td>200-500ms</td>
+                            <td class="check-mark">✅ 优化至50-100ms</td>
+                        </tr>
+                        <tr>
+                            <td><strong>模型管理</strong></td>
+                            <td>多平台，多密钥</td>
+                            <td class="check-mark">✅ 统一API Key，一站式管理</td>
+                        </tr>
+                        <tr>
+                            <td><strong>支付方式</strong></td>
+                            <td>海外信用卡，美元结算</td>
+                            <td class="check-mark">✅ 支持人民币，方式灵活</td>
+                        </tr>
+                        <tr>
+                            <td><strong>技术支持</strong></td>
+                            <td>邮件支持，响应慢</td>
+                            <td class="check-mark">✅ 7×24中文技术支持</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="card">
+                <h2>三步快速集成</h2>
+                <ol>
+                    <li>访问 <a href="https://jeniya.cn/" target="_blank" class="highlight-link">简易API官网</a> 并完成注册，领取免费额度。</li>
+                    <li>在控制台生成您的专属API密钥。</li>
+                    <li>将代码中的请求地址替换为我们的中转地址，即可开始调用 GPT-5.1 及其他模型。</li>
+                </ol>
+                <p><strong>Python 示例代码:</strong></p>
+                <pre><code># OpenAI API 调用示例
+import requests
+
+# 从简易API获取您的Key和中转地址
+API_KEY = "sk-your_jeniya_api_key"
+API_URL = "https://api.jeniya.cn/v1/chat/completions"
+
+headers = {
+    "Authorization": f"Bearer {API_KEY}",
+    "Content-Type": "application/json"
+}
+
+data = {
+    # 在此指定您想体验的最新模型
+    "model": "gpt-5.1-preview", 
+    "messages": [
+        {"role": "system", "content": "你是一个顶尖的AI助手。"},
+        {"role": "user", "content": "请介绍一下 GPT-5.1 的革命性特性。"}
+    ]
+}
+
+response = requests.post(API_URL, headers=headers, json=data)
+print(response.json())</code></pre>
+            </div>
+            
+            <div class="card">
+                <h2>常见问题 (FAQ)</h2>
+                <p><strong>1. 我的数据安全吗？</strong><br>
+                绝对安全。我们仅作为API请求的转发通道，遵循严格的隐私协议，绝不存储您的任何请求或响应数据。</p>
+                <p><strong>2. 支持哪些模型？</strong><br>
+                我们支持市面上所有主流大模型，包括 <a href="https://jeniya.cn/" target="_blank" class="highlight-link">GPT系列 (含GPT-5.1首发)</a>、Claude系列、Deepseek、文心一言、Gemini等，并会持续快速更新。</p>
+                 <p><strong>3. 如何计费？</strong><br>
+                我们采用与官方一致的Token计费模型，但价格更优。您可以在后台清晰地看到每一笔调用的消耗，账单透明。</p>
+            </div>
+
+        </div>
+    </main>
+
+    <script>
+        // JavaScript for dynamically updating the date
+        function formatDate(date) {
+            const year = date.getFullYear();
+            const month = String(date.getMonth() + 1).padStart(2, '0');
+            const day = String(date.getDate()).padStart(2, '0');
+            return `${year}年${month}月${day}日`;
+        }
+        
+        const currentDateElement = document.getElementById('curdate');
+        if (currentDateElement) {
+            currentDateElement.textContent = formatDate(new Date());
+        }
+    </script>
+
+</body>
+</html>
